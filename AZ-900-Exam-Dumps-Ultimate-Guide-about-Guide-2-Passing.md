@@ -59,7 +59,7 @@ The [AZ-900 Exam Dumps](https://passexams4only.com/azure-900-dumps/) examination
 Policy retake
 The retake coverage for the AZ-900 examination is a first-rate difficulty for lots of applicants. The first time you are taking the examination, you ought to wait 24 hours to check the results. This length is regularly too lengthy for a few applicants, so you may need to offer this an attempt if you are nevertheless uncertain approximately whether or not or now no longer you are geared up for the actual thing. Alternatively, you may ask an expert that will help you recognize the retake coverage.
 
-The retake coverage for the [AZ-900 Exam Dumps](https://az900examdumps.com/microsoft-az-900/) certification examination is pretty generous. Applicants have 5 tries to skip the exam each year. The retake price is only $ ninety-nine USD.
+The retake coverage for the [AZ-900 Exam Dumps](https://az900examdumps.com/az-900-exam-dumps/) certification examination is pretty generous. Applicants have 5 tries to skip the exam each year. The retake price is only $ ninety-nine USD.
 
 ### AZ-900 examination Duration
 The period of the AZ-900 actual examination is eighty-five minutes.
