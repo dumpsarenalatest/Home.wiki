@@ -147,7 +147,7 @@ Apply take a look at techniques to set up enterprise developments and their impa
 
 ### Exam Requirements:
 
-[CompTIA Exam Dumps](https://www.certification-questions.com/comptia-exam.html) To reap the CompTIA CASP + score, you have to byskip an examination - CompTIA CASP + (CAS-003). Requirements: none. Recommended Experience: CompTIA recommends that applicants have at the least a decade of IT control enjoy, along with at the least 5 years of hands-on enjoy in technical safety and safety.
+To reap the CompTIA CASP + score, you have to byskip an examination - CompTIA CASP + (CAS-003). Requirements: none. Recommended Experience: CompTIA recommends that applicants have at the least a decade of IT control enjoy, along with at the least 5 years of hands-on enjoy in technical safety and safety.
 
 
 
